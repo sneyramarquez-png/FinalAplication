@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">FinalApplication</string>
+    <string name="name_app">nombre de la aplicacion</string>
+    <string name="name_students">nombre de los integrantes</string>
+</resources>
